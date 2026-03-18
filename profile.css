@@ -1,0 +1,105 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    align-items: center;
+    background: url(./img/green.jpg);
+    background-size: cover;
+}
+.container{
+   display: flex;
+   flex-direction: row;
+
+}
+#profile{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    margin: 20px 180px;
+}
+h3{
+    font-family: 'Times New Roman', Times, serif;
+    margin:0px 10px;
+    
+}
+ li{
+    list-style-type: none;
+    font-size: 20px;
+    font-weight: 800;
+    border: 1px solid transparent;
+    width: 200px;
+}
+ul li{
+    padding: 10px 10px;
+}
+ul li:hover{
+    color: blue;
+    background-color: rgba(221, 194, 194, 0.842);
+}
+a{
+    text-decoration: none;
+    width: 100%;
+    color: purple;
+}
+a:hover{
+    color: black;
+}
+.navbar{
+    height: 1000px;
+    width: 200px;
+    background-color: black;
+}
+.heading{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(23, 131, 202);
+    padding: 10px 50px;
+    color: white;
+    
+    
+}
+
+.welcome{
+    float:right;
+}
+li{
+    list-style-type: none;
+    font-size: 20px;
+    font-weight: 800;
+    border: 1px solid transparent;
+    width: 200px;
+}
+ul li{
+    padding: 10px 10px;
+}
+ul li:hover{
+    color: blue;
+    background-color: rgba(221, 194, 194, 0.942);
+}
+a{
+    text-decoration: none;
+    width: 100%;
+    color: purple;
+}
+a:hover{
+    color: black;
+}
+.navbar{
+    height: 600px;
+    width: 200px;
+    background-color: black;
+}
+.heading{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(23, 131, 202);
+    padding: 10px 50px;
+    color: white;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+h4{
+    margin-bottom: 30px;
+}

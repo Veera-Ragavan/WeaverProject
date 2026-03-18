@@ -1,0 +1,84 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: cyan;
+}
+ul,li,a{
+    text-decoration: none;
+    list-style-type: none;
+    display: inline;
+    padding: 50px 1rem;
+    color: white;
+    font-size: 1.5rem;
+}
+.header{
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-top: 50px;
+    background-color: rgb(29, 76, 177);
+}
+.leader{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+
+}
+.Assi-leader{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+
+}
+ .Secretary{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+h3,h4{
+    margin:10px 70px;
+}
+#misson,#vision{
+    font-size: 20px;
+}
+span{
+    font-size: 25px;
+}
+.about{
+    display: flex;
+    flex-direction: row;
+
+}
+.statement{
+    height: 200px;
+    width: 300px;
+    border: 1px solid black;
+
+}
+.phone,.address{
+    height: 100px;
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: gainsboro;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+    padding: 10px;
+}
+.contactus{
+    background-color: #A7BEAE;
+}

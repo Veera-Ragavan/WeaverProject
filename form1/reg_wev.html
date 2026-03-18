@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form and Login</title>
+    <link rel="stylesheet" href="">
+    <style>
+body
+{
+  background-image: url("https://marketplace.canva.com/EAFuKIbGJJg/1/0/900w/canva-green-watercolor-instagram-story-background-MpipxzoqTl0.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+ 
+* {
+  box-sizing: border-box;
+  }
+}
+/* Add padding to containers */
+.container
+{
+  padding: 5px;
+  background-color: none;
+  max-width: 400px;
+  display: block;
+  margin: auto;
+  min-width: 300px;
+}
+
+/* Full-width input fields */
+input[type=text], input[type=password]
+{
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 10px 0;
+  display: inline-block;
+  border: none;
+  background: #82CDA8;
+}
+
+input[type=text]:focus, input[type=password]:focus
+{
+  background-color: #ddd;
+  outline: none;
+}
+
+/* Overwrite default styles of hr */
+hr
+{
+  border: 2px #808000;
+  margin-bottom: 20px;
+}
+
+/* Set a style for the submit button */
+.registerbtn
+{
+  background-color: #808000;
+  color: doggerblue;
+  padding: 10px 20px;
+  margin: 10px 0px;
+  border: lightgreen;
+  cursor: pointer;
+  width: 100%;
+  opacity: 0.8;
+}
+
+.registerbtn:hover
+{
+  opacity: 1;
+}
+
+/* Add a blue text color to links */
+a {
+  color: red;
+}
+
+/* Set a grey background color and center the text of the "sign in" section */
+.signin
+{
+  background-color: #f1f1f1;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+    <div class="signup">
+        <h1>Sign Up</h1>
+        <form action="reg_wev.php">
+            <hr>
+            <label>First Name</label>
+            <input type="text" name="" id="name" required>
+            <label>Lastt Name</label>
+            <input type="text" name="" id="name" required>
+            <label>Gender</label>
+            <input type="text" name="" required>
+            <label>Contact Number</label>
+            <input type="text" name="" id="no" required>
+            <label>Address</label>
+            <input type="text" name="" id="address" required>
+            <label>Email</label>
+            <input type="email" name="" id="email" required>
+            <label>Password</label>
+            <input type="password" name="" id="pwd" required>
+            <label>Confirm Password</label>
+            <input type="password" name="" id="pwd-confirm" required>
+            <input type="submit" name="" class="registerbtn" value="Register">
+            </hr>
+        </form>
+        <div class="signin">
+        <p>Already have an account?<a href="log_wev.html">Login Here</a></p>
+    </div>
+    </div>
+    
+</body>
+</html>

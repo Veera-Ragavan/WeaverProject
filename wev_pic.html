@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient();
+        }
+        /* img{
+            height: 400px;
+            width: 400px;
+            position: relative;
+            left: 100px;
+        } */
+        h1{
+            color: black;
+        }
+       
+    </style>
+</head>
+<body>
+    <h1 align="center">WEAVERS LIFE CYCLE</h1>
+    <div>
+    <div class="slideshow-container">
+    <div class="slideshow-container">
+
+<div class="mySlides fade">
+ <img src="./img/weaver.jpg" height="400px" width="1325px">
+</div>
+
+<div class="mySlides fade">
+ <img src="./img/1704624655980.jpg" height="400px" width="1325px">
+</div>
+
+<div class="mySlides fade">
+ <img src="./img/home.jpg" height="400px" width="1325px">
+</div>
+
+</div>
+<br>
+
+<div style="text-align:center">
+ <span class="dot"></span> 
+ <span class="dot"></span> 
+ <span class="dot"></span> 
+</div>
+   </div>
+    </div>
+    <script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+ let i;
+ let slides = document.getElementsByClassName("mySlides");
+ let dots = document.getElementsByClassName("dot");
+ for (i = 0; i < slides.length; i++) {
+   slides[i].style.display = "none";  
+ }
+ slideIndex++;
+ if (slideIndex > slides.length) {slideIndex = 1}    
+ for (i = 0; i < dots.length; i++) {
+   dots[i].className = dots[i].className.replace(" active", "");
+ }
+ slides[slideIndex-1].style.display = "block";  
+ dots[slideIndex-1].className += " active";
+ setTimeout(showSlides, 2000); // Change image every 2 seconds
+}
+</script>
+    <center>
+    <img src="./img/1704624333205.jpg" alt="" height="400px" width="400px" >
+    <img src="./img/1704624346985.jpg" alt=""height="400px" width="400px" >
+    <img src="./img/1704624355748.jpg" alt=""height="400px" width="400px">
+    <img src="./img/1704624655980.jpg" alt=""height="400px" width="400px">
+    <img src="./img/1704624821319.jpg" alt=""height="400px" width="400px">
+    <img src="./img/1704624885620.jpg" alt=""height="400px" width="400px">
+    <img src="./img/admin.jpg" alt=""height="400px" width="400px">
+    <img src="./img/home.jpg" alt=""height="400px" width="400px">
+    <img src="./img/login.jpg" alt=""height="400px" width="400px">
+    <img src="./img/signup1.jpg" alt=""height="400px" width="400px">
+    </center>
+    
+</body>
+</html>

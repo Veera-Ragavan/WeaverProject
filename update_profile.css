@@ -1,0 +1,293 @@
+/* :root{
+    --blue:#3498db;
+    --dark-blue:#2980b9;
+    --red:#e74c3c;
+    --dark-red:#c0392b;
+    --black:#333;
+    --white:#fff;
+    --light-bg:#eee;
+    --box-shadow:0 5px 10px rgba(0,0,0,.1);
+ }
+ 
+ *{
+    font-family: 'Poppins', sans-serif;
+    margin:0; padding:0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+    overflow-y: hidden;
+ }
+
+ 
+ *::-webkit-scrollbar{
+    width: 10px;
+ }
+ 
+ *::-webkit-scrollbar-track{
+    background-color: transparent;
+ }
+ 
+ *::-webkit-scrollbar-thumb{
+    background-color: var(--blue);
+ } */
+
+ *{
+   padding: 0px;
+   margin: 0px;
+   box-sizing: border-box;
+ }
+
+li{
+   list-style-type: none;
+   font-size: 20px;
+   font-weight: 800;
+   border: 1px solid transparent;
+   width: 200px;
+}
+ul li{
+   padding: 10px 10px;
+}
+ul li:hover{
+   color: blue;
+   background-color: rgba(221, 194, 194, 0.942);
+}
+a{
+   text-decoration: none;
+   width: 100%;
+   color: purple;
+}
+a:hover{
+   color: black;
+}
+.navbar{
+   height: 800px;
+   width: 200px;
+   background-color: black;
+}
+.heading{
+   width: 100%;
+   height: 50px;
+   background-color: rgb(23, 131, 202);
+   padding: 10px 50px;
+   color: white;
+   overflow-x: hidden;
+   overflow-y: hidden;
+}
+h3{
+ position: relative;
+ left: 1100px;
+ bottom:20px;
+
+}
+ 
+ .btn,
+ .delete-btn{
+    width: 50%;
+    border-radius: 5px;
+    padding:10px 30px;
+    color:var(--white);
+    display: inline;
+    text-align: center;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: green;
+ }
+ 
+ .btn{
+    background-color: var(--blue);
+   width: 30%;
+ }
+ 
+ .btn:hover{
+    background-color: var(--dark-blue);
+ }
+ 
+ .delete-btn{
+    background-color: var(--red);
+   
+   
+
+ }
+ 
+ .delete-btn:hover{
+    background-color: var(--dark-red);
+ }
+ 
+ .message{
+    margin:10px 0;
+    width: 100%;
+    border-radius: 5px;
+    padding:10px;
+    text-align: center;
+    background-color: var(--red);
+    color:var(--white);
+    font-size: 20px;
+ }
+ 
+ .form-container{
+    min-height: 100vh;
+    background-color: var(--light-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:20px;
+ }
+ 
+ .form-container form{
+    padding:20px;
+    background-color: var(--white);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    width: 500px;
+    border-radius: 5px;
+ }
+ 
+ .form-container form h3{
+    margin-bottom: 10px;
+    font-size: 30px;
+    color:var(--black);
+    text-transform: uppercase;
+ }
+ 
+ .form-container form .box{
+    width: 100%;
+    border-radius: 5px;
+    padding:12px 14px;
+    font-size: 18px;
+    color:var(--black);
+    margin:10px 0;
+    background-color: var(--light-bg);
+ }
+ 
+ .form-container form p{
+    margin-top: 15px;
+    font-size: 20px;
+    color:var(--black);
+ }
+ 
+ .form-container form p a{
+    color:var(--red);
+ }
+ 
+ .form-container form p a:hover{
+    text-decoration: underline;
+ }
+ 
+ .container{
+    min-height: 100vh;
+    background-color: gainsboro;
+    display: flex;
+   
+ } 
+ 
+ #profile{
+   height: 150px;
+   width: 150px;
+   border-radius: 50%;
+   margin: 20px 180px;
+}
+ .container .profile{
+    padding:20px;
+    background-color: var(--white);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    width: 400px;
+    border-radius: 5px;
+ }
+ 
+ .container .profile img{
+    height: 130px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 5px;
+ }
+ 
+ .container .profile h3{
+    margin:5px 0;
+    font-size: 20px;
+    color:var(--black);
+ }
+ 
+ .container .profile p{
+    margin-top: 20px;
+    color:var(--black);
+    font-size: 20px;
+ }
+ 
+ .container .profile p a{
+    color:var(--red);
+ }
+ 
+ .container .profile p a:hover{
+    text-decoration: underline;
+ }
+ 
+ .update-profile{
+    min-height: 100vh;
+    background-color: var(--light-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:20px;
+ }
+ 
+ .update-profile form{
+    padding:20px;
+    background-color: var(--white);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    width: 700px;
+    border-radius: 5px;
+    margin: 0px 250px;
+    width:600px;
+    border: 1px solid white;
+    background-color: white;
+ }
+ 
+ .update-profile form img{
+    height: 200px;
+    width: 200p;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 5px;
+ }
+ 
+ .update-profile form .flex{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap:15px;
+ }
+ 
+ .update-profile form .flex .inputBox{
+    width: 49%;
+ }
+ 
+ .update-profile form .flex .inputBox span{
+    text-align: left;
+    display: block;
+    margin-top: 15px;
+    font-size: 17px;
+    color:var(--black);
+ }
+ 
+ .update-profile form .flex .inputBox .box{
+    width: 100%;
+    border-radius: 5px;
+    background-color: var(--light-bg);
+    padding:12px 14px;
+    font-size: 17px;
+    color:var(--black);
+    margin-top: 10px;
+ }
+ 
+ @media (max-width:650px){
+    .update-profile form .flex{
+       flex-wrap: wrap;
+       gap:0;
+    }
+    .update-profile form .flex .inputBox{
+       width: 100%;
+    }
+ }

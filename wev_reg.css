@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-image: url(./img/log_back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.container{
+    max-width: 700px;
+    width: 100%;
+    padding: 25px 30px;
+    background-color: #96b18f ;
+    border-radius: 5px;
+    
+
+}
+.container .title{
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+    color:rgb(8, 78, 51);
+}
+.container form{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 10px 0 12px 0;
+}
+form .form-group{
+    margin-bottom: 15px;
+    width: calc(100%/2 - 20px);
+}
+form span{
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.form-group input{
+    height: 40px;
+    width: 80%;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 15px;
+    border-bottom-width: 2px;
+    transition: all 0.3s ease;
+}
+.form-group input:focus,
+.form-group input:valid{
+    border-color: orange;
+}
+form .button{
+    height: 40px;
+    width: 50%;
+}
+form .button button{
+    width: 100%;
+    height: 100%;
+    outline: none;
+    cursor: pointer;
+    background: black;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 10px;
+
+    
+}
+form .button button:hover{
+    background: rgb(232, 4, 4);
+}
+
+p{
+
+    padding-top: 20px;
+    font-size: 15px;
+    margin-left: 300px;
+}
+
+@media(max-width: 584px){
+    .container{
+        max-width: 100%;
+    }
+    form .form-group{
+        margin-bottom: 15px;
+        width: 100%;
+    }
+    .container form{
+        max-height: 400px;
+        overflow-y: scroll;
+    }
+    .container form::-webkit-scrollbar{
+        width: 0;
+    }
+    form .button{
+        margin: 20px 0;
+    }
+}

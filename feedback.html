@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Rating</title>
+<style>
+    .star-rating {
+        font-size: 2em;
+    }
+
+    .star-rating input[type="radio"] {
+        display: none;
+    }
+
+    .star-rating label {
+        cursor: pointer;
+    }
+
+    .star-rating input[type="radio"] + label:before {
+        content: '\2606'; /* Empty star */
+    }
+
+    .star-rating input[type="radio"]:checked + label:before,
+    .star-rating input[type="radio"]:checked + label ~ input[type="radio"] + label:before {
+        content: '\2605'; /* Filled star */
+        color: #ffc107; /* Star color */
+    }
+</style>
+</head>
+<body>
+
+<h2>Rate This Product</h2>
+
+<form id="ratingForm" action="feedback1.php" method="POST">
+    <div class="star-rating">
+        <input type="radio" id="star5" name="rating" value="5"><label for="star5"></label>
+         <input type="radio" id="star4" name="rating" value="4"><label for="star4"></label>
+         <input type="radio" id="star3" name="rating" value="3"><label for="star3"></label>
+         <input type="radio" id="star2" name="rating" value="2"><label for="star2"></label>
+         <input type="radio" id="star1" name="rating" value="1"><label for="star1"></label>
+        
+      
+    </div><br><br>
+
+    <button type="submit">Submit Rating</button>
+</form>
+
+<script>
+    const labels = document.querySelectorAll('.star-rating label');
+
+    labels.forEach(function(label, index) {
+        label.addEventListener('click', function() {
+            // Fill all stars up to the clicked star
+            for (let i = 0; i <= index; i++) {
+                labels[i].previousElementSibling.checked = true;
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

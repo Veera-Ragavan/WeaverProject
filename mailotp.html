@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-image: url("{% static 'Image/back.jpg' %}");
+            background-repeat: no-repeat;
+            background-size: cover;
+    
+        }
+    
+        .d1 {
+            margin-top: 100px;
+            background-color: white;
+            min-height:300px;
+            max-width: 1000px;
+           
+        }
+        h2{
+            padding:30px;
+        }
+        input[type='reset'],input[type='submit']
+        {
+            height: 40px;
+            width:150px;
+        }
+        
+        input,select{
+            height: 40px;
+            width:250px;
+        }
+        textarea{
+            height: 100px;
+            width:250px;
+        }
+        #head
+        {
+            background-color: rgb(255, 255, 255);
+            height: 140px;
+            width:100%;
+    
+        }
+    </style>
+    <link rel="stylesheet" href="style1.css'">
+</head>
+    <body>
+        <div style="background-color: white;height: 100px;" class="logo-container">
+            <div class="logo">Meet The World Tourism</div>
+            </div>
+        <center>
+            <div class="d1" >
+                <h2>New Registration</h2>
+        <form action=" UserRegistration1" method="post">
+            <table cellspacing="20px" cellpadding="20px">
+        <tr>
+            <td>User Name</td>
+            <td><input type="text" name="txt1"></td>
+        </tr>
+        <tr>
+            <td>Mail ID</td>
+            <td><input type="mail" name="txt2"></td>
+        </tr>
+        <tr>
+            <td><input class="btn btn-dark" type="reset" value="Clear"></td>
+                <td><input class="btn btn-primary" type="submit" value="Send OTP"></td>
+        </tr>
+        </table>
+    </form>
+    </div>
+    </body>
+    </html>

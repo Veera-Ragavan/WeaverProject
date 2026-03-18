@@ -1,0 +1,66 @@
+/* Your existing CSS code */
+
+/* Style for the form container */
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Style for the form heading */
+.update_profile h5 {
+    color: #333;
+    text-align: center;
+    font-size: 20px;
+}
+
+/* Style for the form itself */
+.edit_form {
+    background-color: #f1a5a5;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for form labels */
+.form_group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Style for input boxes */
+.box {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+/* Style for the cancel link */
+.cancel_button{
+    color: white;
+    background-color: #4CAF50;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+a{
+background-color: #4CAF50;
+    text-decoration: none;
+     border: none;
+}
+
+/* Style for the update button */
+.update_button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Your existing CSS code */

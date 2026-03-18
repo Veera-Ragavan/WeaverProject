@@ -1,0 +1,106 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <link rel="stylesheet" href="Register.css">
+</head>
+<body style="background-color:#090979">
+  <div class="signup-form">
+    <img src="./img/ad_log.jpg" class="sgin" alt="Picture">
+  <form  action="db_reg.php" method="POST">
+    <h2 class="heading">Register</h2>
+    <div class="input-container">
+      <label for="Comp_Name"></label>
+      <input type="text" id="Comp_Name" name="Name" size="27" placeholder="Company Name" required>
+      <span id="errorCompanyName"></span>
+    </div>
+    <div class="input-container">
+      <label for="Comp_Email"></label>
+      <input type="email" id="Comp_Email" name="Email" size="27" placeholder="Email" required>
+      <span id="errorEmail"></span>
+    </div>
+    <div class="input-container">
+      <label for="password"></label>
+      <input type="password" id="password" name="password" size="27" placeholder="Password" required>
+      <span id="errorPassword"></span>
+    </div>
+    <div class="input-container">
+      <label for="Confirm_password"></label>
+      <input type="password" id="Confirm_password" name="Confirm_password" size="27" placeholder="Confirm Password" required>
+      <span id="errorConfirmPassword"></span>
+    </div>
+    <div>
+      <button type="submit" class="submit">Sign Up</button>
+    </div>
+  </form>
+</div>
+  <script>
+    document.querySelector('button[type="submit"]').addEventListener('click', function(event) {
+      // Retrieve form inputs
+      var companyNameInput = document.getElementById('Comp_Name');
+      var emailInput = document.getElementById('Comp_Email');
+      var passwordInput = document.getElementById('password');
+      var confirmPasswordInput = document.getElementById('Confirm_password');
+
+      // Retrieve the error elements
+      var errorCompanyName = document.getElementById('errorCompanyName');
+      var errorEmail = document.getElementById('errorEmail');
+      var errorPassword = document.getElementById('errorPassword');
+      var errorConfirmPassword = document.getElementById('errorConfirmPassword');
+
+      // Reset previous error messages
+      errorCompanyName.textContent = '';
+      errorEmail.textContent = '';
+      errorPassword.textContent = '';
+      errorConfirmPassword.textContent = '';
+
+      // Validate Company Name (non-empty)
+      if (companyNameInput.value.trim() === '') {
+        errorCompanyName.textContent = 'Please enter your company name.';
+        companyNameInput.focus();
+        event.preventDefault();
+        return;
+      }
+
+      // Validate Email (non-empty and valid format)
+      var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (emailInput.value.trim() === '') {
+        errorEmail.textContent = 'Please enter your email address.';
+        emailInput.focus();
+        event.preventDefault();
+        return;
+      } else if (!emailRegex.test(emailInput.value)) {
+        errorEmail.textContent = 'Please enter a valid email address.';
+        emailInput.focus();
+        event.preventDefault();
+        return;
+      }
+
+      // Validate Password (non-empty and at least 6 characters)
+      if (passwordInput.value === '') {
+        errorPassword.textContent = 'Please enter a password.';
+        passwordInput.focus();
+        event.preventDefault();
+        return;
+      } else if (passwordInput.value.length < 6) {
+        errorPassword.textContent = 'Password must be at least 6 characters.';
+        passwordInput.focus();
+        event.preventDefault();
+        return;
+      }
+
+      // Validate Confirm Password (matches password)
+      if (confirmPasswordInput.value === '') {
+        errorConfirmPassword.textContent = 'Please confirm your password.';
+        confirmPasswordInput.focus();
+        event.preventDefault();
+        return;
+      } else if (confirmPasswordInput.value !== passwordInput.value) {
+        errorConfirmPassword.textContent = 'Passwords do not match.';
+        confirmPasswordInput.focus();
+        event.preventDefault();
+        return;
+      }
+    });
+  </script>
+</body>
+</html>

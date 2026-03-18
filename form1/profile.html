@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .profile-container {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        p {
+            margin: 10px 0;
+            color: #555;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #007BFF;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <h2>User Profile</h2>
+        
+        <p><strong>Name:</strong> <?php echo $fname['fname'] . ' ' . $lname['lname']; ?></p>
+        <p><strong>Email:</strong> <?php echo $email['email']; ?></p>
+        <p><strong>Gender:</strong> <?php echo $gender['gender']; ?></p>
+        <p><strong>Age:</strong> <?php echo $age['age']; ?></p>
+        <p><strong>Contact Number:</strong> <?php echo $number['number']; ?></p>
+        <p><strong>Address:</strong> <?php echo $address['address']; ?></p>
+
+        <!-- Add more details as needed -->
+
+        <a href="edit_profile.php">Edit Profile</a>
+        <a href="logout.php">Logout</a>
+    </div>
+</body>
+</html>

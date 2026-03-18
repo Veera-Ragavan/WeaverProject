@@ -1,0 +1,186 @@
+ 
+
+
+
+
+
+
+
+<!-- register.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="text/javascript" href="">
+    <style>
+        /* styles.css */
+
+body
+{
+  background-image: url("https://marketplace.canva.com/EAFuKIbGJJg/1/0/900w/canva-green-watercolor-instagram-story-background-MpipxzoqTl0.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+ 
+* {
+  box-sizing: border-box;
+  }
+}
+/* Add padding to containers */
+.container
+{
+  padding: 5px;
+  background-color: none;
+  max-width: 400px;
+  display: block;
+  margin: auto;
+  min-width: 300px;
+}
+
+/* Full-width input fields */
+input
+{
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 10px 0;
+  display: inline-block;
+  border: none;
+  background: #82CDA8;
+}
+
+
+input:focus
+{
+  background-color: #ddd;
+  outline: none;
+}
+select
+{
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 10px 0;
+  display: inline-block;
+  border: none;
+  background: #82CDA8;
+}
+
+
+/* Overwrite default styles of hr */
+hr
+{
+  border: 2px #808000;
+  margin-bottom: 20px;
+}
+
+/* Set a style for the submit button */
+.registerbtn
+{
+  background-color: #808000;
+  color: doggerblue;
+  padding: 10px 20px;
+  margin: 10px 100px;
+  border: lightgreen;
+  cursor: pointer;
+  width: 50%;
+  opacity: 0.8;
+}
+
+.registerbtn:hover
+{
+  opacity: 1;
+}
+
+/* Add a blue text color to links */
+a {
+  color: red;
+}
+
+/* Set a grey background color and center the text of the "sign in" section */
+.signin
+{
+  background-color: #f1f1f1;
+  text-align: center;
+}
+
+p{
+  text-align: center;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form action="reg.php" method="post" name="reg" onsubmit="return validateForm()">
+            <h2 align="center">Register</h2>
+            <hr>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" name="phone" id="phone" required>
+        
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required>
+
+            <label for="role">Role:</label>
+            <select name="role" id="role" required>
+              <option value="" ></option>
+                <option value="buyer">Buyer</option>
+                <option value="seller">Seller</option>
+            </select>
+
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="pwd" required>
+
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" name="confirm_password" id="pwd-confirm" required>
+
+            <button type="submit" class="registerbtn" name="submit">Register</button>
+            <p>Already Have an Account<a href="log.html">SignIn Here</a></p>
+        </hr>
+        </form>
+    </div>
+
+    <script>
+      function validateForm(){
+    var name=document.getElementById("name").value;
+    var no=document.getElementById("phone").value;
+    var email=document.getElementById("email").value;
+    var pwd=document.getElementById("pwd").value;
+    var pwd_confirm=document.getElementById("pwd-confirm").value;
+
+    
+    //Check if any field is empty
+    if(name ==="" || no ==="" || email ==="" || pwd ==="" || pwd_confirm ==="" ){
+        alert("Please fill the Fields.");
+        return false;
+    }
+    if (no.length !== 10) {
+        alert("Please enter a valid 10-digit number.");
+        return false;
+    }
+
+    //Basic email validation
+        var emailRegex=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if(!emailRegex.test(email)){
+            alert("Please enter a valid email address.");
+            return false;
+         }
+         //password length check
+         if(pwd.length < 8){
+            alert("Password must be at least 8 characters long.");
+            return false;
+         }
+         //password match check
+         if(pwd!==pwd_confirm) {
+            alert("Passwords do not match.");
+            return false;
+        }  
+        alert("Form Submitted Successfully");
+        return true;            
+        }
+    </script>
+</body>
+</html>

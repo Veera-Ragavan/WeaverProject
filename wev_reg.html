@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="wev_reg.css">
+    <title>Registration Form</title>
+    <script src="script.js" defer></script>
+    <style>
+    
+    
+    form .button button{
+    width: 60%;
+    height: 120;
+    outline: none;
+    cursor: pointer;
+    background: black;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+    margin-left: 220px;
+}
+form .button button:hover{
+    background: rgb(232, 4, 4);
+}
+.jpg{
+    margin-right: 50px;
+}
+.jpg input[type="file"]{
+    height: 50px;
+    width: 90%;
+}
+p{
+    text-align: center;
+    padding-top:8px;
+    font-size: 18px;
+    margin-left:180px ;
+}
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">Registration</div>
+        <form name="wev" method="POST" action="reg_wev.php" enctype="multipart/form-data" onsubmit="return validateForm()">
+            <div class="form-group">
+                <span>First Name</span>
+                <input type="text" placeholder="Enter first name" name="fname" id="fname" required>
+            </div>
+            <div class="form-group">
+                <span>Last Name</span>
+                <input type="text" placeholder="Enter Last Name" name="lname" id="lname" required>
+            </div>
+            <div class="">
+                <span>Gender</span>
+                <input type="radio" name="gender" id="gender" value="Male" required>Male
+                <input type="radio" name="gender" id="gender" value="Female" required>Female
+                
+            </div>
+            <div class="form-group">
+                <span>Age</span>
+                <input type="text" placeholder="Enter Age" name="age" id="age" required>
+            </div>
+            <div class="form-group">
+                <span>Contact</span>
+                <input type="text" placeholder="Enter ContactNumber" name="number" id="number" value="" required>
+            </div>
+            <div class="form-group">
+                <span>Address</span>
+                <input type="text" placeholder="Enter Address" name="address" id="address" required>
+            </div>
+            <div class="form-group">
+                <span>Email</span>
+                <input type="email" placeholder="Enter Email" name="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <span>Password</span>
+                <input type="password" placeholder="Enter password" name="upswd1" id="upswd1" required>
+            </div>
+            <div class="form-group">
+                <span>Confirm Password</span>
+                <input type="password" placeholder="Enter Confirm password" name="upswd2" id="upswd2" required>
+            </div>
+            <div class="jpg">
+            <span>Image</span>
+            <input type="file" name="image"accept="image/jpg, image/jpeg, image/png">
+            </div>
+            <div class="button">
+                <button type="submit" value="submit" name="submit" >Register</button>
+            </div>
+            <p>Already have an account?<a href="login_wev.php">Login Here</a></p>
+        </form>
+    </div>
+</body>
+</html>
